@@ -1,0 +1,11 @@
+.dart_tool/
+.codex-attachments/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+coverage/
+*.iml
+.idea/
+.vscode/
+android/local.properties
